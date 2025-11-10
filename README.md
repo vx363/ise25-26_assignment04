@@ -76,3 +76,18 @@ Update title and description:
 ```shell
 curl --header "Content-Type: application/json" --request PUT --data '{"id":4,"name":"New coffee","description":"Great croissants","type":"CAFE","campus":"ALTSTADT","street":"Hauptstraße","houseNumber":"95","postalCode":69117,"city":"Heidelberg"}' http://localhost:8080/api/pos/4 # set correct POS id here and in the body
 ```
+
+#### New Feature import POS
+opencode with local llm:
+b) ich habe opencode mit lm studio verwendet, da ich gerne lokal und open source arbeite (dann muss ich meine Daten nicht überall angeben)
+
+c) Input:
+/init
+plan a new feature. it should import a new POS based on an existing openstreetmap entry
+you missunderstood. i want the user to be able to add a POS based on an openstreetmap entry
+that sounds good
+only the osm id should suffice. as for the specific fields: it should have the same design as the other pos. same goes for the representation to the user: it should be the same as before. 
+that sounds good
+are you finished?
+then print the code
+design and implement the osmDataService interface
